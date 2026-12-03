@@ -4,7 +4,7 @@
 #Codigo fuente : autor propio
 
 
-# Matriz con los nombres de los recursos y las horas trabajadas
+# Matriz con los nombres y las horas trabajadas
 # durante los cinco días de la semana.
 
 matriz = [
